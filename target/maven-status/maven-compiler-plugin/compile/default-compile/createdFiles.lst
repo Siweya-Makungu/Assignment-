@@ -1,2 +1,4 @@
-com\mycompany\series\Series.class
-com\mycompany\series\SeriesModel.class
+com\mycompany\carwashapp\BookingSlip.class
+com\mycompany\carwashapp\BookedCar.class
+com\mycompany\carwashapp\CarwashApp.class
+com\mycompany\carwashapp\Car.class
